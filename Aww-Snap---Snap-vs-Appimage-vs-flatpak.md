@@ -5,8 +5,7 @@ I've heard about appimages as a good alternative, but what are all the differenc
 Here's a page that compares snaps, appimage, and flatpak:
 https://github.com/AppImage/AppImageKit/wiki/Similar-projects#comparison
 
-Next to do ... figure out how to replace the ubuntu repositories with Mint ones since Mint is committed to not using snaps.
-
+Next to do ... figure out how to replace the Ubuntu repositories with Mint ones since Mint is committed to not using snaps.
 
 
 Linux Mint dumps Ubuntu Snap : Ubuntu - Reddit
@@ -17,3 +16,7 @@ https://news.ycombinator.com/item?id=23771847&p=2
 
 Why does everyone hate snaps
 https://www.billdietrich.me/LinuxProblems.html#SnapComplaint
+
+Linux Mint dumps Ubuntu Snap
+
+https://www.zdnet.com/article/linux-mint-dumps-ubuntu-snap/
