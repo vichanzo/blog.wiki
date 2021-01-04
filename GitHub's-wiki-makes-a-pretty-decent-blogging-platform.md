@@ -1,6 +1,8 @@
   GNU nano 4.8                                                    GitHub's-wiki-makes-a-pretty-decent-blogging-platform.md                                                               
 # March 12, 2017
 
+Copied from https://github.com/stickfigure/blog
+
 I've been thinking about blogging again, but I'm put off by all the existing blog platforms. What I really want seems to be a GitHub wiki:
 
  * **Edit in Markdown**. It's the same github-flavored markdown I use for development, which is pretty much the only wiki syntax I can remember these days.
