@@ -12,7 +12,8 @@ It can also let you run a program in ssh and exit the ssh session and keep progr
 
 
 
-Simple commands
+##Simple commands
+
 CTRL-B c - create new window
 
 CTRL-B 1 - switch to window 1
