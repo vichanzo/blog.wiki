@@ -32,6 +32,8 @@ CTRL-B d - detach
 
 CTRL-B ? List all keybindings
 
+tmux new-session -s name
+
 tmux list-sessions
 
 tmux attach -t 0
