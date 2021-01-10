@@ -4,6 +4,8 @@ https://www.youtube.com/watch?v=BHhA_ZKjyxo
 
 https://gist.github.com/mloskot/4285396
 
+https://web.archive.org/web/20200603210306/http://cheat.errtheblog.com/s/tmux
+
 
 Tmux lets you have multiple terminals open even when using ssh.
 It can also let you run a program in ssh and exit the ssh session and keep programs running "in the background"
