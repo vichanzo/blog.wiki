@@ -1,5 +1,7 @@
 Just started playing with tmux
+
 https://www.youtube.com/watch?v=BHhA_ZKjyxo
+
 https://gist.github.com/mloskot/4285396
 
 
