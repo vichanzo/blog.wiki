@@ -5,12 +5,21 @@ sudo yum-config-manager --add-repo \
 sudo yum install docker-ce
 sudo systemctl start docker
 sudo usermod -aG docker $USER 
+sudo yum install oracle-epel-release-el8
 ```
 
 Test Docker:
 ```
 docker run hello-world
 ```
+
+Install docker-compose (https://hayato-iriumi.net/2021/09/05/how-to-install-docker-and-docker-compose-on-oracle-linux-7/)
+```
+sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
+```
+
+
 
 Ansible playbook:
 ```
