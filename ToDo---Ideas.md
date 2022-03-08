@@ -13,3 +13,6 @@ Random list
 
 * Jellyfin in the Cloud
 > with FireTV (connect FireTV to Jellyfin in the cloud to view cloud stored videos)
+
+
+1. https://www.techcrumble.net/2019/12/how-install-docker-and-docker-compose-using-ansible-playbooks/
