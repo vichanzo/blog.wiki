@@ -1,0 +1,36 @@
+Install Docker using Yum:
+```
+sudo yum-config-manager --add-repo \
+   https://download.docker.com/linux/centos/docker-ce.repo
+sudo yum install docker-ce
+```
+
+Test Docker:
+```
+docker run hello-world
+```
+
+Ansible playbook:
+```
+-
+    hosts: all
+    become: true
+    remote_user: root
+    tasks:
+        -
+            name: set system timezone
+            timezone:
+                name: America/Toronto
+        -
+            name: add custom repository
+            yum_repository:
+                name: centos_o
+                description: custom repositories
+                baseurl: http://example.net/mirror/centos_o.repo
+        -
+            name: ensure mariadb is installed
+            yum:
+                name: mariadb-server-5.5.*
+                state: installed
+
+```
